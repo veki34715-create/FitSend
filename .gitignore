@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.egg-info/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+build/
+dist/
+*.spec
+.env
+.env.*
+FitSend-*/
+Thumbs.db
+.DS_Store

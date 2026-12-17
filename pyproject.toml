@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fitsend"
+version = "0.1.0"
+description = "Fit photos and PDFs into attachment-sized batches, entirely on your computer."
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["Pillow==13.0.0"]
+
+[project.scripts]
+fitsend = "fitsend.cli:main"
+
+[tool.setuptools]
+packages = ["fitsend"]
+
+[tool.ruff]
+line-length = 100
